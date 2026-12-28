@@ -1,7 +1,7 @@
 {
  "name": "Moon cards",
  "short_name": "Moon cards",
- "description": "Japanese flash cards and short stories for JLPT N5, N4 and N3",
+ "description": "Japanese flash cards, short stories, animated clips and videos for JLPT N5, N4 and N3",
  "id": "./",
  "start_url": "./",
  "scope": "./",
