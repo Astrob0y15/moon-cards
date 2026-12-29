@@ -1,6 +1,6 @@
 # Lamp cards
 
-Biblical Greek flash cards, Bible stories, animated clips, picture questions, practice tests and recorded voices in the Erasmian pronunciation. It installs on a phone and works offline.
+Biblical Greek alphabet lessons, flash cards, Bible stories, animated clips, picture questions, practice tests and recorded voices in the Erasmian pronunciation. It installs on a phone and works offline.
 
 Open it: https://astrob0y15.github.io/moon-cards/greek/
 
